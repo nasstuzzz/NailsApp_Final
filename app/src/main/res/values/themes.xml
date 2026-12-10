@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NailsApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Настройка фона и статус-бара -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/background</item>
+
+        <!-- Убираем фиолетовый акцент Material Design -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/primary_light</item>
+        <item name="colorSurface">@color/surface</item>
+    </style>
+
+    <style name="Theme.NailsApp" parent="Base.Theme.NailsApp" />
+</resources>

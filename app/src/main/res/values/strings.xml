@@ -1,0 +1,61 @@
+<resources>
+    <!-- Общие -->
+    <string name="app_name">NailsApp</string>
+    <string name="btn_back">Назад</string>
+
+    <!-- Главный экран -->
+    <string name="title_choose_master">Выберите мастера</string>
+    <string name="title_choose_service">Выберите услугу</string>
+    <string name="btn_next">Далее</string>
+    <string name="master_anastasia">Анастасия</string>
+    <string name="master_maria">Мария</string>
+    <string name="service_manicure">Маникюр</string>
+    <string name="service_gel">Покрытие гель-лак</string>
+    <string name="service_extension">Наращивание</string>
+    <string name="rating">★ 5.0</string>
+
+    <!-- Экран Календаря -->
+    <string name="title_choose_date">Выберите дату</string>
+    <string name="title_choose_time">Выберите время</string>
+    <string name="btn_book">Записаться</string>
+    <string name="time_10_00">10:00</string>
+    <string name="time_12_00">12:00</string>
+    <string name="time_14_00">14:00</string>
+
+    <!-- Экран Успеха -->
+    <string name="title_success">Запись подтверждена!</string>
+    <string name="btn_done">Готово</string>
+
+    <!-- Экран Записей -->
+    <string name="title_my_records">Мои записи</string>
+    <string name="btn_cancel_record">Отменить запись</string>
+    <string name="no_records">У вас пока нет активных записей</string>
+
+    <!-- Профиль и Избранное -->
+    <string name="title_profile">Профиль</string>
+    <string name="title_favorites">Избранное</string>
+    <string name="title_about_app">О приложении</string>
+    <string name="title_contact">Связаться с нами</string>
+    <string name="notification_title">Уведомления</string>
+    <string name="no_fav_masters">Нет избранных мастеров</string>
+    <string name="fav_hint">Нажмите на сердечко на главной</string>
+    <string name="fav_info">★ 5.0 · Любимый мастер</string>
+
+    <!-- Экран отмены -->
+    <string name="title_cancelled">Запись отменена</string>
+    <string name="cancel_hint">Вы можете записаться снова в любое время</string>
+
+    <!-- Экран автора -->
+    <string name="title_author">Об авторе</string>
+    <string name="author_project_title">Индивидуальный проект</string>
+    <string name="author_project_theme">на тему «Электронная запись для мастера маникюра»</string>
+    <string name="author_project_subject">по дисциплине «МДК.01.03. Разработка мобильных приложений»</string>
+    <string name="author_prepared">Проект подготовил:</string>
+    <string name="author_name">Гриценко Анастасия</string>
+    <string name="author_group">Группа 403-ИС-23</string>
+    <string name="author_supervisor_title">Руководитель проекта:</string>
+    <string name="author_supervisor">Кусков Ф. В.</string>
+
+    <!-- Экран Моих Записей (пустой) -->
+    <string name="empty_records">У вас пока нет активных записей</string>
+</resources>
